@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>Orkosi</AssemblyName>
+    <RootNamespace>Orkosi</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageId>Orkosi</PackageId>
+    <Version>0.1.0</Version>
+    <Title>Orkosi</Title>
+    <Authors>Orkosi</Authors>
+    <Company>Orkosi</Company>
+    <Product>Orkosi</Product>
+    <Copyright>Copyright (c) 2026 Orkosi</Copyright>
+    <Description>The official .NET library for the Orkosi API: create products, run tasks, publish to social networks and manage ads from your own code.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://orkosi.com/build-with</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Orkosi/orkosi-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>orkosi;sdk;api;ai-agents;mcp</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
