@@ -9,20 +9,8 @@ networks, manage ads and read analytics from your own code or from an agent you 
 
 ## Install
 
-The `Orkosi` package is not on NuGet yet. Until it is, use this repository directly. Either reference the project:
-
 ```bash
-git clone https://github.com/Orkosi/orkosi-dotnet.git
-dotnet add reference path/to/orkosi-dotnet/src/Orkosi/Orkosi.csproj
-```
-
-or build the package yourself and install it from a local folder:
-
-```bash
-dotnet pack path/to/orkosi-dotnet/src/Orkosi -c Release -o ./packages
-dotnet new nugetconfig
-dotnet nuget add source "$PWD/packages" --name orkosi-local --configfile nuget.config
-dotnet add package Orkosi --version 0.1.0
+dotnet add package Orkosi
 ```
 
 ## First call

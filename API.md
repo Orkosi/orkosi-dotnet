@@ -212,10 +212,12 @@ The appointment book of a product: services, team, free times, appointments and 
 
 Model Context Protocol transport
 
-| Method                      | Route       | What it does                                                          |
-| --------------------------- | ----------- | --------------------------------------------------------------------- |
-| `client.Mcp.McpInfoAsync()` | `GET /mcp`  | Transport note: this server answers POST only (no server-sent events) |
-| `client.Mcp.McpAsync(body)` | `POST /mcp` | Model Context Protocol endpoint (Streamable HTTP, stateless)          |
+| Method                                        | Route                 | What it does                                                                 |
+| --------------------------------------------- | --------------------- | ---------------------------------------------------------------------------- |
+| `client.Mcp.McpInfoAsync()`                   | `GET /mcp`            | Transport note: this server answers POST only (no server-sent events)        |
+| `client.Mcp.McpAsync(body)`                   | `POST /mcp`           | Model Context Protocol endpoint (Streamable HTTP, stateless)                 |
+| `client.Mcp.McpDirectoryInfoAsync(profile)`   | `GET /mcp/{profile}`  | Transport note: this address answers POST only (no server-sent events)       |
+| `client.Mcp.McpDirectoryAsync(profile, body)` | `POST /mcp/{profile}` | The same endpoint with the reduced tool list an assistant directory is given |
 
 ## Meta
 

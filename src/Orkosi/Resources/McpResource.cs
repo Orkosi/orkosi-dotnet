@@ -44,4 +44,29 @@ public sealed class McpResource
     {
         return _client.RequestAsync("POST", "/mcp", null, body, cancellationToken);
     }
+
+    /// <summary>
+    /// Transport note: this address answers POST only (no server-sent events)
+    /// <para>GET /mcp/{profile}</para>
+    /// </summary>
+    /// <param name="profile">The <c>profile</c> of the route.</param>
+    /// <param name="cancellationToken">Cancels the call.</param>
+    /// <returns>The parsed JSON answer, or null when the answer is empty.</returns>
+    public Task<JsonNode?> McpDirectoryInfoAsync(object profile, CancellationToken cancellationToken = default)
+    {
+        return _client.RequestAsync("GET", $"/mcp/{Wire.PathValue(profile)}", null, null, false, cancellationToken);
+    }
+
+    /// <summary>
+    /// The same endpoint with the reduced tool list an assistant directory is given
+    /// <para>POST /mcp/{profile}</para>
+    /// </summary>
+    /// <param name="profile">The <c>profile</c> of the route.</param>
+    /// <param name="body">The JSON to send: an anonymous object, a dictionary or a JsonNode.</param>
+    /// <param name="cancellationToken">Cancels the call.</param>
+    /// <returns>The parsed JSON answer, or null when the answer is empty.</returns>
+    public Task<JsonNode?> McpDirectoryAsync(object profile, object body, CancellationToken cancellationToken = default)
+    {
+        return _client.RequestAsync("POST", $"/mcp/{Wire.PathValue(profile)}", null, body, cancellationToken);
+    }
 }
